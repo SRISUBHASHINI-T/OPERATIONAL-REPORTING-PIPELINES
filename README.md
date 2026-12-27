@@ -5,7 +5,7 @@ group. Each one reads from a Fabric Lakehouse, applies business logic in
 PySpark/pandas, and emails a formatted report (Excel or HTML) on a schedule.
 
 > All brands, stores, tables, columns, terminal IDs and e-mail addresses are
-> **fictional**. The logic mirrors real reporting pipelines; the data model is
+> **fictional**. The data model is
 > illustrative.
 
 | # | Notebook | Output | What it shows |
