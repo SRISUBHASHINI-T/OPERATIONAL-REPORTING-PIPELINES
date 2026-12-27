@@ -1,4 +1,4 @@
-# Retail Analytics Notebooks (Microsoft Fabric / PySpark)
+# Operational Reporting Pipelines (Microsoft Fabric / PySpark)
 
 Four production-style reporting notebooks for a multi-brand, multi-store retail
 group. Each one reads from a Fabric Lakehouse, applies business logic in
